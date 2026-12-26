@@ -1,0 +1,1 @@
+{"client_id":"https://dhimasab.github.io/so-hee-mcp-client/client-metadata.json","client_name":"So Hee (Muse)","client_uri":"https://dhimasab.github.io/so-hee-mcp-client/","grant_types":["authorization_code"],"redirect_uris":["https://agent.meta.ai/api/hatch/oauth/callback"],"response_types":["code"],"token_endpoint_auth_method":"none"}
